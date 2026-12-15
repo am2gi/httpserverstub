@@ -19,7 +19,12 @@ When Serve_html is set to 0, the original behavior is maintained — the server 
 
 When Serve_html is set to 1, HTML serving is enabled.
 
-You can download it to your server using the command
-example(x64-x32):{wget https://github.com/am2gi/httpserverstub/releases/download/release/httpserverstub-x86_64.tar.gz}
-{tar -xzvf httpserverstub-x86_64.tar.gz}
-{./httpserverstub-x86_64}
+Download, unpack, and run the server (a default `server_http_config.888` file will be generated automatically on the first run):
+
+example(x64-32):
+```bash
+wget https://github.com/am2gi/httpserverstub/releases/download/release/httpserverstub-x86_64.tar.gz
+tar -xzvf httpserverstub-x86_64.tar.gz
+./httpserverstub-x86_64
+```
+For 32-bit x86 systems, replace `x86_64` with `i686` in the commands above.
