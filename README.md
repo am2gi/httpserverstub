@@ -18,3 +18,8 @@ Html_files	index.html	Comma-separated list of allowed files
 When Serve_html is set to 0, the original behavior is maintained — the server returns a 403 Forbidden status for GET and HEAD requests.
 
 When Serve_html is set to 1, HTML serving is enabled.
+
+You can download it to your server using the command
+example(x64-x32):{wget https://github.com/am2gi/httpserverstub/releases/download/release/httpserverstub-x86_64.tar.gz}
+{tar -xzvf httpserverstub-x86_64.tar.gz}
+{./httpserverstub-x86_64}
