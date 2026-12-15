@@ -1,0 +1,11 @@
+[*Port:#8008#*
+*Client_timeout:#5000#*
+*Bind_ip:#127.0.0.1#*
+*Server_name:#httpserverstub#*
+*Max_clients:#256#*
+*Max_per_ip:#16#*
+*Rate_per_minute:#60#*
+*Terminal_logs:#1#*
+*Serve_html:#0#*
+*Html_dir:#www#*
+*Html_files:#index.html#*}
